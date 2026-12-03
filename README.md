@@ -6,7 +6,7 @@ IRLab studies extended reality (XR), 3D interaction, immersive simulation and tr
 
 ## Member submissions
 
-Students can [submit profiles, projects, publications, and news in their browser](submissions/README.md). Maintainers follow the [website maintenance guide](docs/website-maintenance.md).
+Choose a [website update guide](submissions/guide/README.md): edit an existing project directly, or submit profile and content updates for a maintainer to publish. Maintainers follow the [website maintenance guide](docs/website-maintenance.md).
 
 ## Local preview
 
@@ -28,3 +28,4 @@ Department of Computer Science
 Iowa State University  
 Durham 073, Ames, Iowa  
 [kopper@iastate.edu](mailto:kopper@iastate.edu)
+
