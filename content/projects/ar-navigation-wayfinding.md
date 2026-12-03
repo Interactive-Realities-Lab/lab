@@ -7,6 +7,9 @@ status: active
 featured: false
 umbrella: public-safety-xr
 umbrella_label: XR for Public Safety
+project_image: media/projects/ar-navigation-wayfinding/ar-navigation-wayfinding/floor-trail.png
+image_alt: AR route markers and a task panel in an indoor corridor.
+show_project_hero: false
 summary: Studying augmented-reality guidance for indoor navigation, spatial search, and attention across tasks.
 related_people:
 - tanim-ahmed
