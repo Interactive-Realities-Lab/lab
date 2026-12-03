@@ -20,6 +20,6 @@ Finding a destination indoors requires people to interpret spatial information w
 This research is part of [FirstModulAR]({{< relref "/projects/firstmodular" >}}), which develops AR interfaces for public-safety applications.
 
 
-{{< project_figure src="media/projects/ar-navigation-wayfinding/floor-trail.png" alt="AR route markets and a task panel in an indoor corridor." max_width="820" hover="ture" >}}
-AR route guidance diplayed alongside a task panel.
+{{< project_figure src="media/projects/ar-navigation-wayfinding/ar-navigation-wayfinding/floor-trail.png" alt="AR route markers and a task panel in an indoor corridor." max_width="820" hover="true" >}}
+AR route guidance displayed alongside a task panel.
 {{< /project_figure >}}
